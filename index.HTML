@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КнигаРецептів - Рецепти та Спільнота</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. ВЕРХНЯ ЧОРНА ПАНЕЛЬ -->
+    <div class="top-bar">
+        <div class="container">
+            <nav class="top-nav-left">
+                <a href="#">СПІЛЬНОТА</a>
+                <a href="#">КНИГИ</a>
+                <a href="#">РЕЦЕПТИ</a>
+                <a href="#">ПОПУЛЯРНЕ</a>
+            </nav>
+            <div class="top-nav-right">
+                <a href="#">РЕЄСТРАЦІЯ</a>
+                <a href="#">ВХІД</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. ГОЛОВНА БІЛА ШАПКА -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-text">Cook<span>book</span></span>
+            </div>
+            <div class="search-bar">
+                <select name="categories">
+                    <option>Усі категорії</option>
+                </select>
+                <input type="text" placeholder="Пошук рецептів...">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="user-menu">
+                <div class="cart">🛒 <span class="cart-count">3</span></div>
+                <div class="avatar-block">
+                    <img src="avatar.jpg" alt="Аватар" class="avatar">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. ГОЛОВНИЙ БАНЕР -->
+    <section class="hero-banner">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <!-- Зайву картинку звідси видалено, тепер CSS зробить її гарним фоном -->
+                <h1>Куряче М'ясо</h1>
+                <a href="#" class="btn-more">Більше</a>
+            </div>
+            <div class="social-icons">
+                <a href="#" class="fb">FB</a>
+                <a href="#" class="yt">YT</a>
+                <a href="#" class="tw">TW</a>
+                <a href="#" class="pin">PIN</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. ГОЛОВНИЙ БЛОК КОНТЕНТУ -->
+    <main class="container main-content-wrapper">
+        
+        <!-- ЛІВА ПАНЕЛЬ: ФІЛЬТРИ -->
+        <aside class="recipe-filters">
+            <h2 class="filter-main-title">Фільтри рецептів</h2>
+            
+            <div class="filter-group">
+                <h3>Дієта</h3>
+                <ul>
+                    <li><a href="#">Без молочних продуктів</a></li>
+                    <li><a href="#" class="active-filter">Без яєць</a></li>
+                    <li><a href="#">Без цукру</a></li>
+                    <li><a href="#">Без глютену</a></li>
+                </ul>
+            </div>
+
+            <div class="filter-group">
+                <h3>Алергії</h3>
+                <ul>
+                    <li><a href="#">Глютен</a></li>
+                    <li><a href="#">Бобові</a></li>
+                    <li><a href="#">Зернові</a></li>
+                    <li><a href="#">Фрукти</a></li>
+                </ul>
+            </div>
+
+            <div class="filter-group">
+                <h3>Кухня</h3>
+                <ul>
+                    <li><a href="#">Азійська</a></li>
+                    <li><a href="#">Італійська</a></li>
+                    <li><a href="#">Китайська</a></li>
+                    <li><a href="#">Тайська</a></li>
+                </ul>
+            </div>
+
+            <div class="filter-group">
+                <h3>Цілі</h3>
+                <ul>
+                    <li><a href="#" class="active-filter">Втрата ваги</a></li>
+                    <li><a href="#">Свіжість</a></li>
+                    <li><a href="#">Активність</a></li>
+                    <li><a href="#">Багате харчування</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- ПРАВА ЧАСТИНА: МЕНЮ ТА КАРТКИ СТРАВ -->
+        <div class="main-recipes-content">
+            
+            <!-- Підкатегорії (Головна, Огляд, Допомога, Профіль) -->
+            <nav class="content-sub-nav">
+                <a href="#" class="sub-nav-active">Головна</a>
+                <a href="#">Огляд</a>
+                <a href="#">Допомога</a>
+                <a href="#">Профіль</a>
+            </nav>
+
+            <!-- БЛОК 1: КУХНІ -->
+            <section class="recipes-category-block">
+                <h2 class="category-heading">Кухні</h2>
+                <div class="recipes-grid">
+                    
+                    <!-- Картка 1 -->
+                    <div class="food-card">
+                        <div class="card-image-box">
+                            <img src="thai.jpg" alt="Тайська">
+                            <div class="card-overlay-title">Thai</div>
+                        </div>
+                        <div class="card-info">
+                            <div class="card-header-row">
+                                <h4>Тайський тофу стір-фрай</h4>
+                                <span class="price-tag">$ 125</span>
+                            </div>
+                            <p class="meta-text">🕒 30 хв • Дуже суха</p>
+                            <p class="stats-text">👥 35 • 🔥 55 • ⭐⭐⭐⭐☆</p>
+                        </div>
+                    </div>
+
+                    <!-- Картка 2 -->
+                    <div class="food-card">
+                        <div class="card-image-box">
+                            <img src="chinese.jpg" alt="Китайська">
+                            <div class="card-overlay-title">Chinese</div>
+                        </div>
+                        <div class="card-info">
+                            <div class="card-header-row">
+                                <h4>Креветки Кунг Пао</h4>
+                                <span class="price-tag">$ 125</span>
+                            </div>
+                            <p class="meta-text">🕒 30 хв • Дуже суха</p>
+                            <p class="stats-text">👥 35 • 🔥 55 • ⭐⭐⭐⭐⭐</p>
+                        </div>
+                    </div>
+
+                    <!-- Картка 3 -->
+                    <div class="food-card">
+                        <div class="card-image-box">
+                            <img src="mexican.jpg" alt="Мексиканська">
+                            <div class="card-overlay-title">Mexican</div>
+                        </div>
+                        <div class="card-info">
+                            <div class="card-header-row">
+                                <h4>Мексиканська курка</h4>
+                                <span class="price-tag">$ 123</span>
+                            </div>
+                            <p class="meta-text">🕒 40 хв • Дуже суха</p>
+                            <p class="stats-text">👥 80 • 🔥 100 • ⭐⭐⭐⭐⭐</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <!-- БЛОК 2: ДІЄТИЧНІ СТРАВИ -->
+            <section class="recipes-category-block">
+                <h2 class="category-heading">Дієтичні страви</h2>
+                <div class="recipes-grid">
+                    
+                    <!-- Картка 1 -->
+                    <div class="food-card">
+                        <div class="card-image-box">
+                            <img src="eggs.jpg" alt="Дієта">
+                        </div>
+                        <div class="card-info">
+                            <div class="card-header-row">
+                                <h4>Яєчні білкові укуси</h4>
+                                <span class="price-tag">$ 123</span>
+                            </div>
+                            <p class="meta-text">🕒 10 хв • Дуже легка</p>
+                            <p class="stats-text">👥 80 • 🔥 100 • ⭐⭐⭐⭐☆</p>
+                        </div>
+                    </div>
+
+                    <!-- Картка 2 -->
+                    <div class="food-card">
+                        <div class="card-image-box">
+                            <img src="greek salad.jpg" alt="Салат">
+                        </div>
+                        <div class="card-info">
+                            <div class="card-header-row">
+                                <h4>Грецький salat Фаро</h4>
+                                <span class="price-tag">$ 123</span>
+                            </div>
+                            <p class="meta-text">🕒 15 хв • Дуже суха</p>
+                            <p class="stats-text">👥 80 • 🔥 100 • ⭐⭐⭐⭐⭐</p>
+                        </div>
+                    </div>
+
+                    <!-- Картка 3 -->
+                    <div class="food-card">
+                        <div class="card-image-box">
+                            <img src="diet.jpg" alt="Закуска">
+                        </div>
+                        <div class="card-info">
+                            <div class="card-header-row">
+                                <h4>Середземноморська закуска</h4>
+                                <span class="price-tag">$123</span>
+                            </div>
+                            <p class="meta-text">🕒 30 хв • Дуже суха</p>
+                            <p class="stats-text">👥 80 • 🔥 100 • ⭐⭐⭐⭐⭐</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <!-- БЛОК 3: ВИПІЧКА -->
+            <section class="recipes-category-block">
+                <h2 class="category-heading">Випічка</h2>
+                <div class="recipes-grid">
+                    
+                    <!-- Картка 1 -->
+                    <div class="food-card">
+                        <div class="card-image-box">
+                            <img src="cookies.jpg" alt="Печиво">
+                        </div>
+                        <div class="card-info">
+                            <div class="card-header-row">
+                                <h4>Вівсяне печиво з шоколадом</h4>
+                                <span class="price-tag">$ 95</span>
+                            </div>
+                            <p class="meta-text">🕒 20 хв • Класика</p>
+                            <p class="stats-text">👥 120 • 🔥 80 • ⭐⭐⭐⭐⭐</p>
+                        </div>
+                    </div>
+
+                    <!-- Картка 2 -->
+                    <div class="food-card">
+                        <div class="card-image-box">
+                            <img src="cake.jpg" alt="Торт">
+                        </div>
+                        <div class="card-info">
+                            <div class="card-header-row">
+                                <h4>Шоколадний кекс</h4>
+                                <span class="price-tag">$ 110</span>
+                            </div>
+                            <p class="meta-text">🕒 45 хв • Шоколадний</p>
+                            <p class="stats-text">👥 45 • 🔥 150 • ⭐⭐⭐⭐⭐</p>
+                        </div>
+                    </div>
+
+                    <!-- Картка 3 -->
+                    <div class="food-card">
+                        <div class="card-image-box">
+                            <img src="bread.jpg" alt="Хліб">
+                        </div>
+                        <div class="card-info">
+                            <div class="card-header-row">
+                                <h4>Цільнозерновий хліб</h4>
+                                <span class="price-tag">$ 60</span>
+                            </div>
+                            <p class="meta-text">🕒 60 хв • Корисний</p>
+                            <p class="stats-text">👥 200 • 🔥 40 • ⭐⭐⭐⭐⭐</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+    <!-- 5. ПІДВАЛ САЙТУ  -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p class="footer-copy">&copy; 2026 Cookbook. Усі права захищено.</p>
+            <div class="footer-links">
+                <a href="#">Про нас</a>
+                <a href="#">Політика конфіденційності</a>
+                <a href="#">Контакти</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

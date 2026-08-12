@@ -306,7 +306,6 @@ a {
     margin-bottom: 25px;
 }
 
-/* Сітка для 3 карток у ряд */
 .recipes-grid {
     display: flex;
     gap: 25px;

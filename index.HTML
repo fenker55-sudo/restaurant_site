@@ -8,22 +8,6 @@
 </head>
 <body>
 
-    <div class="top-bar">
-        <div class="container">
-            <nav class="top-nav-left">
-                <a href="#">СПІЛЬНОТА</a>
-                <a href="#">КНИГИ</a>
-                <a href="#">РЕЦЕПТИ</a>
-                <a href="#">ПОПУЛЯРНЕ</a>
-            </nav>
-            <div class="top-nav-right">
-                <a href="#">РЕЄСТРАЦІЯ</a>
-                <a href="#">ВХІД</a>
-            </div>
-        </div>
-    </div>
-
-
     <header class="main-header">
         <div class="container">
             <div class="logo">
@@ -37,10 +21,7 @@
                 <button class="search-btn">🔍</button>
             </div>
             <div class="user-menu">
-                <div class="cart">🛒 <span class="cart-count">3</span></div>
-                <div class="avatar-block">
-                    <img src="avatar.jpg" alt="Аватар" class="avatar">
-                </div>
+                <div class="cart">🛒 <span class="cart-count">0</span></div>
             </div>
         </div>
     </header>
@@ -104,7 +85,6 @@
                 <a href="#" class="sub-nav-active" data-tab="tab-golovna">Головна</a>
                 <a href="#" data-tab="tab-oglyad">Огляд</a>
                 <a href="#" data-tab="tab-dopomoga">Допомога</a>
-                <a href="#" data-tab="tab-profil">Профіль</a>
             </nav>
 
             <!-- ГОЛОВНА -->
@@ -178,6 +158,8 @@
                     </div>
                 </section>
 
+            </div>
+
             <!-- ОГЛЯД -->
             <div class="tab-content" id="tab-oglyad">
                 <section class="recipes-category-block">
@@ -224,37 +206,29 @@
                 </section>
             </div>
 
-            <!-- ПРОФІЛЬ -->
-            <div class="tab-content" id="tab-profil">
-                <section class="recipes-category-block">
-                    <h2 class="category-heading">Профіль</h2>
-                    <div class="profile-card">
-                        <img src="avatar.jpg" alt="Аватар" class="profile-avatar">
-                        <div class="profile-info">
-                            <h3 class="profile-name">Максим</h3>
-                            <p class="profile-email">maksdzhyhita@gmail.com</p>
-                            <div class="profile-meta">
-                                <span>📖 12 рецептів</span>
-                                <span>⭐ 34 обраних</span>
-                                <span>👥 156 підписників</span>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-            </div>
-
         </div>
     </main>
     <footer class="main-footer">
         <div class="container footer-container">
             <p class="footer-copy">&copy; 2026 Cookbook. Усі права захищено.</p>
             <div class="footer-links">
-                <a href="#">Про нас</a>
+                <a href="about.html">Про нас</a>
                 <a href="#">Політика конфіденційності</a>
                 <a href="#">Контакти</a>
             </div>
         </div>
     </footer>
+    <div class="cart-modal-overlay" id="cart-modal-overlay">
+        <div class="cart-modal">
+            <div class="cart-modal-header">
+                <h3 id="cart-modal-title">Кошик</h3>
+                <button class="cart-modal-close" id="cart-modal-close">&times;</button>
+            </div>
+            <div class="cart-modal-body" id="cart-modal-body">
+            </div>
+        </div>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>

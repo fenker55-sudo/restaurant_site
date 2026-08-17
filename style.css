@@ -7,6 +7,9 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
 a {
@@ -23,11 +26,6 @@ a {
     width: 100%;
 }
 
-.top-bar {
-    background-color: #111111;
-    padding: 12px 0;
-}
-
 .top-nav-left a, .top-nav-right a {
     color: #aaaaaa;
     font-size: 11px;
@@ -35,10 +33,6 @@ a {
     letter-spacing: 1px;
     margin-right: 25px;
     transition: color 0.2s ease;
-}
-
-.top-nav-right a:last-child {
-    margin-right: 0;
 }
 
 .top-nav-left a:hover, .top-nav-right a:hover {
@@ -139,19 +133,6 @@ a {
     right: -15px;
 }
 
-.avatar-block {
-    position: relative;
-}
-
-.avatar {
-    width: 45px;
-    height: 45px;
-    border-radius: 50px;
-    object-fit: cover;
-    border: 2px solid #00b050;
-    cursor: pointer;
-}
-
 .hero-banner {
     background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('salat.jpg');
     background-size: cover;
@@ -233,6 +214,7 @@ a {
     justify-content: space-between;
     align-items: flex-start;
     margin-top: 40px;
+    margin-bottom: 60px;
 }
 
 .recipe-filters {
@@ -300,7 +282,6 @@ a {
     padding-bottom: 10px;
 }
 
-/* Переключение вкладок */
 .tab-content {
     display: none;
 }
@@ -337,6 +318,8 @@ a {
     overflow: hidden;
     border: 1px solid #eeeeee;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
 }
 
 .food-card:hover {
@@ -367,7 +350,12 @@ a {
     text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
 }
 
-.card-info { padding: 15px; }
+.card-info {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
 
 .card-header-row {
     display: flex;
@@ -395,6 +383,28 @@ a {
     font-size: 12px;
     color: #666666;
     margin-top: 5px;
+}
+
+.btn-order {
+    margin-top: 12px;
+    padding: 10px 0;
+    width: 100%;
+    background-color: #509E2F;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-order:hover {
+    background-color: #3f7d24;
+}
+
+.btn-order.ordered {
+    background-color: #00b050;
 }
 
 /* Огляд */
@@ -433,7 +443,6 @@ a {
     max-width: 700px;
 }
 
-/* Допомога */
 .help-list {
     display: flex;
     flex-direction: column;
@@ -458,17 +467,6 @@ a {
     line-height: 1.5;
 }
 
-/* Профіль */
-.profile-card {
-    display: flex;
-    align-items: center;
-    gap: 25px;
-    border: 1px solid #eeeeee;
-    border-radius: 8px;
-    padding: 25px;
-    max-width: 600px;
-}
-
 .profile-avatar {
     width: 90px;
     height: 90px;
@@ -477,30 +475,10 @@ a {
     border: 3px solid #509E2F;
 }
 
-.profile-name {
-    font-size: 22px;
-    color: #111111;
-    margin-bottom: 5px;
-}
-
-.profile-email {
-    font-size: 14px;
-    color: #888888;
-    margin-bottom: 12px;
-}
-
-.profile-meta {
-    display: flex;
-    gap: 18px;
-    font-size: 13px;
-    color: #509E2F;
-    font-weight: 600;
-}
-
 .main-footer {
     background-color: #1a1a1a;
     padding: 30px 0;
-    margin-top: 60px;
+    margin-top: auto;
     width: 100%;
 }
 
@@ -539,4 +517,324 @@ a {
     font-size: 18px;
     color: #666666;
     padding: 40px 0;
+}
+
+.about-page {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 0 15px;
+}
+
+.about-block {
+    margin-bottom: 50px;
+}
+
+.about-title {
+    font-size: 38px;
+    font-weight: normal;
+    color: #509E2F;
+    margin-bottom: 20px;
+}
+
+.about-subtitle {
+    font-size: 26px;
+    font-weight: normal;
+    color: #509E2F;
+    margin-bottom: 20px;
+}
+
+.about-text {
+    font-size: 16px;
+    color: #444444;
+    line-height: 1.7;
+}
+
+.author-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.author-name {
+    font-size: 20px;
+    color: #111111;
+    margin-bottom: 6px;
+}
+
+.author-text {
+    font-size: 14px;
+    color: #666666;
+    margin-bottom: 12px;
+}
+
+.inline-link {
+    color: #509E2F;
+    font-weight: 600;
+}
+
+.inline-link:hover {
+    text-decoration: underline;
+}
+
+.github-link {
+    display: inline-block;
+    background-color: #509E2F;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.github-link:hover {
+    background-color: #3f7d24;
+}
+
+.cart {
+    user-select: none;
+}
+
+.cart-modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.cart-modal-overlay.open {
+    display: flex;
+}
+
+.cart-modal {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    max-height: 85vh;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 22px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.cart-modal-header h3 {
+    font-size: 20px;
+    color: #111111;
+}
+
+.cart-modal-close {
+    background: none;
+    border: none;
+    font-size: 26px;
+    line-height: 1;
+    color: #999999;
+    cursor: pointer;
+}
+
+.cart-modal-close:hover {
+    color: #111111;
+}
+
+.cart-modal-body {
+    padding: 20px 22px;
+    overflow-y: auto;
+}
+
+.cart-empty-msg {
+    text-align: center;
+    color: #888888;
+    padding: 30px 0;
+    font-size: 15px;
+}
+
+.cart-items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.cart-item-img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+.cart-item-info {
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.cart-item-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #111111;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.cart-item-price {
+    font-size: 12px;
+    color: #888888;
+    margin-top: 2px;
+}
+
+.cart-item-qty {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.qty-btn {
+    width: 26px;
+    height: 26px;
+    border: 1px solid #dddddd;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qty-btn:hover {
+    background-color: #eaeaea;
+}
+
+.cart-item-subtotal {
+    font-size: 14px;
+    font-weight: 600;
+    color: #509E2F;
+    width: 70px;
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.cart-item-remove {
+    background: none;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.cart-modal-footer {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #eeeeee;
+}
+
+.cart-total {
+    font-size: 16px;
+    color: #111111;
+    margin-bottom: 14px;
+    text-align: right;
+}
+
+.btn-checkout, .btn-pay {
+    width: 100%;
+    padding: 12px 0;
+    background-color: #509E2F;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-checkout:hover, .btn-pay:hover {
+    background-color: #3f7d24;
+}
+
+.cart-summary-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #333333;
+}
+
+.cart-summary-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-back {
+    flex-shrink: 0;
+    padding: 12px 16px;
+    background-color: #f0f0f0;
+    color: #333333;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-back:hover {
+    background-color: #e2e2e2;
+}
+
+.cart-success {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.cart-success-icon {
+    font-size: 46px;
+    margin-bottom: 12px;
+}
+
+.cart-success-text {
+    font-size: 16px;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+.btn-close-success {
+    padding: 12px 30px;
+    background-color: #509E2F;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-close-success:hover {
+    background-color: #3f7d24;
 }

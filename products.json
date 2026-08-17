@@ -124,5 +124,89 @@
       "🔥": 40,
       "⭐": "⭐⭐⭐⭐⭐"
     }
+  },
+  {
+    "id": 10,
+    "title": "",
+    "name": "Овочеве карі з кокосовим молоком",
+    "price": 190,
+    "category": "bez laktozy",
+    "image": "kari.jpg",
+    "description": "🕒 30 хв • Корисний",
+    "stats": {
+      "👥": 153,
+      "🔥": 50,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 11,
+    "title": "",
+    "name": "Тайський Пад Тай",
+    "price": 250,
+    "category": "bez laktozy",
+    "image": "tai.jpg",
+    "description": "🕒 20 хв • Корисний",
+    "stats": {
+      "👥": 60,
+      "🔥": 30,
+      "⭐": "⭐⭐⭐⭐☆"
+    }
+  },
+  {
+    "id": 12,
+    "title": "",
+    "name": "Гарбузовий крем-суп",
+    "price": 95,
+    "category": "bez laktozy",
+    "image": "crem.jpg",
+    "description": "🕒 35 хв • Корисний",
+    "stats": {
+      "👥": 137,
+      "🔥": 62,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 13,
+    "title": "",
+    "name": "Вівсяна каша з бананом та горіхами",
+    "price": 25,
+    "category": "bez yaets",
+    "image": "vivsyanka.jpg",
+    "description": "🕒 10 хв • Швидкий, Корисний",
+    "stats": {
+      "👥": 144,
+      "🔥": 76,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 14,
+    "title": "",
+    "name": "Легкий овочевий суп",
+    "price": 35,
+    "category": "bez yaets",
+    "image": "crem.jpg",
+    "description": "🕒 30 хв • Гаряча",
+    "stats": {
+      "👥": 136,
+      "🔥": 89,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 15,
+    "title": "",
+    "name": "Гречка з грибами та цибулею",
+    "price": 45,
+    "category": "bez yaets",
+    "image": "crem.jpg",
+    "description": "🕒 25 хв • Легка",
+    "stats": {
+      "👥": 56,
+      "🔥": 17,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
   }
 ]

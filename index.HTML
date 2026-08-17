@@ -68,40 +68,32 @@
             <div class="filter-group">
                 <h3>Дієта</h3>
                 <ul>
-                    <li><a href="#">Без молочних продуктів</a></li>
-                    <li><a href="#" class="active-filter">Без яєць</a></li>
-                    <li><a href="#">Без цукру</a></li>
-                    <li><a href="#">Без глютену</a></li>
+                    <li><a href="#" class="active-filter" data-filter="bez-moloka">Без молочних продуктів</a></li>
+                    <li><a href="#" class="active-filter" data-filter="bez-yaets">Без яєць</a></li>
+                    <li><a href="#" class="active-filter" data-filter="bez-cukru">Без цукру</a></li>
+                    <li><a href="#" class="active-filter" data-filter="bez-glutenu">Без глютену</a></li>
                 </ul>
             </div>
 
-            <div class="filter-group">
-                <h3>Алергії</h3>
-                <ul>
-                    <li><a href="#">Глютен</a></li>
-                    <li><a href="#">Бобові</a></li>
-                    <li><a href="#">Зернові</a></li>
-                    <li><a href="#">Фрукти</a></li>
-                </ul>
-            </div>
+
 
             <div class="filter-group">
                 <h3>Кухня</h3>
                 <ul>
-                    <li><a href="#">Азійська</a></li>
-                    <li><a href="#">Італійська</a></li>
-                    <li><a href="#">Китайська</a></li>
-                    <li><a href="#">Тайська</a></li>
+                    <li><a href="#" data-filter="aziyska">Азійська</a></li>
+                    <li><a href="#" data-filter="italiyska">Італійська</a></li>
+                    <li><a href="#" data-filter="kytayska">Китайська</a></li>
+                    <li><a href="#" data-filter="tayska">Тайська</a></li>
                 </ul>
             </div>
 
             <div class="filter-group">
                 <h3>Цілі</h3>
                 <ul>
-                    <li><a href="#" class="active-filter">Втрата ваги</a></li>
-                    <li><a href="#">Свіжість</a></li>
-                    <li><a href="#">Активність</a></li>
-                    <li><a href="#">Багате харчування</a></li>
+                    <li><a href="#" class="active-filter" data-filter="vtrata-vagy">Втрата ваги</a></li>
+                    <li><a href="#" data-filter="svizhist">Свіжість</a></li>
+                    <li><a href="#" data-filter="aktyvnist">Активність</a></li>
+                    <li><a href="#" data-filter="bahate-harchuvannya">Багате харчування</a></li>
                 </ul>
             </div>
         </aside>
@@ -118,253 +110,74 @@
             <!-- ГОЛОВНА -->
             <div class="tab-content active-tab" id="tab-golovna">
 
-                <section class="recipes-category-block">
+                <p id="no-results-msg" class="no-results-msg">За цим фільтром рецептів поки немає 🙁</p>
+
+                <section class="recipes-category-block" data-category="kuhni">
                     <h2 class="category-heading">Кухні</h2>
                     <div class="recipes-grid">
-
-                        <div class="food-card">
-                            <div class="card-image-box">
-                                <img src="thai.jpg" alt="Тайська">
-                                <div class="card-overlay-title">Thai</div>
-                            </div>
-                            <div class="card-info">
-                                <div class="card-header-row">
-                                    <h4>Тайський тофу стір-фрай</h4>
-                                    <span class="price-tag">550 грн</span>
-                                </div>
-                                <p class="meta-text">🕒 30 хв • Дуже суха</p>
-                                <p class="stats-text">👥 35 • 🔥 55 • ⭐⭐⭐⭐☆</p>
-                            </div>
-                        </div>
-
-                        <div class="food-card">
-                            <div class="card-image-box">
-                                <img src="chinese.jpg" alt="Китайська">
-                                <div class="card-overlay-title">Chinese</div>
-                            </div>
-                            <div class="card-info">
-                                <div class="card-header-row">
-                                    <h4>Креветки Кунг Пао</h4>
-                                    <span class="price-tag">450 грн</span>
-                                </div>
-                                <p class="meta-text">🕒 30 хв • Дуже суха</p>
-                                <p class="stats-text">👥 35 • 🔥 55 • ⭐⭐⭐⭐⭐</p>
-                            </div>
-                        </div>
-
-                        <div class="food-card">
-                            <div class="card-image-box">
-                                <img src="mexican.jpg" alt="Мексиканська">
-                                <div class="card-overlay-title">Mexican</div>
-                            </div>
-                            <div class="card-info">
-                                <div class="card-header-row">
-                                    <h4>Мексиканська курка</h4>
-                                    <span class="price-tag">750 грн</span>
-                                </div>
-                                <p class="meta-text">🕒 40 хв • Дуже суха</p>
-                                <p class="stats-text">👥 80 • 🔥 100 • ⭐⭐⭐⭐⭐</p>
-                            </div>
-                        </div>
-
                     </div>
                 </section>
 
-                <section class="recipes-category-block">
+                <section class="recipes-category-block" data-category="dieta">
                     <h2 class="category-heading">Дієтичні страви</h2>
                     <div class="recipes-grid">
-
-                        <div class="food-card">
-                            <div class="card-image-box">
-                                <img src="eggs.jpg" alt="Дієта">
-                            </div>
-                            <div class="card-info">
-                                <div class="card-header-row">
-                                    <h4>Яєчні білкові укуси</h4>
-                                    <span class="price-tag">150 грн</span>
-                                </div>
-                                <p class="meta-text">🕒 10 хв • Дуже легка</p>
-                                <p class="stats-text">👥 80 • 🔥 100 • ⭐⭐⭐⭐☆</p>
-                            </div>
-                        </div>
-
-                        <div class="food-card">
-                            <div class="card-image-box">
-                                <img src="greek salad.jpg" alt="Салат">
-                            </div>
-                            <div class="card-info">
-                                <div class="card-header-row">
-                                    <h4>Грецький salat Фаро</h4>
-                                    <span class="price-tag">200 грн</span>
-                                </div>
-                                <p class="meta-text">🕒 15 хв • Дуже суха</p>
-                                <p class="stats-text">👥 80 • 🔥 100 • ⭐⭐⭐⭐⭐</p>
-                            </div>
-                        </div>
-
-                        <div class="food-card">
-                            <div class="card-image-box">
-                                <img src="diet.jpg" alt="Закуска">
-                            </div>
-                            <div class="card-info">
-                                <div class="card-header-row">
-                                    <h4>Середземноморська закуска</h4>
-                                    <span class="price-tag">100 грн</span>
-                                </div>
-                                <p class="meta-text">🕒 30 хв • Дуже суха</p>
-                                <p class="stats-text">👥 80 • 🔥 100 • ⭐⭐⭐⭐⭐</p>
-                            </div>
-                        </div>
-
                     </div>
                 </section>
 
-                <section class="recipes-category-block">
+                <section class="recipes-category-block" data-category="vypichka">
                     <h2 class="category-heading">Випічка</h2>
                     <div class="recipes-grid">
-
-                        <div class="food-card">
-                            <div class="card-image-box">
-                                <img src="cookies.jpg" alt="Печиво">
-                            </div>
-                            <div class="card-info">
-                                <div class="card-header-row">
-                                    <h4>Вівсяне печиво з шоколадом</h4>
-                                    <span class="price-tag">95 грн</span>
-                                </div>
-                                <p class="meta-text">🕒 20 хв • Класика</p>
-                                <p class="stats-text">👥 120 • 🔥 80 • ⭐⭐⭐⭐⭐</p>
-                            </div>
-                        </div>
-
-                        <div class="food-card">
-                            <div class="card-image-box">
-                                <img src="cake.jpg" alt="Торт">
-                            </div>
-                            <div class="card-info">
-                                <div class="card-header-row">
-                                    <h4>Шоколадний кекс</h4>
-                                    <span class="price-tag">110 грн</span>
-                                </div>
-                                <p class="meta-text">🕒 45 хв • Шоколадний</p>
-                                <p class="stats-text">👥 45 • 🔥 150 • ⭐⭐⭐⭐⭐</p>
-                            </div>
-                        </div>
-                        <div class="food-card">
-                            <div class="card-image-box">
-                                <img src="bread.jpg" alt="Хліб">
-                            </div>
-                            <div class="card-info">
-                                <div class="card-header-row">
-                                    <h4>Цільнозерновий хліб</h4>
-                                    <span class="price-tag">60 грн</span>
-                                </div>
-                                <p class="meta-text">🕒 60 хв • Корисний</p>
-                                <p class="stats-text">👥 200 • 🔥 40 • ⭐⭐⭐⭐⭐</p>
-                            </div>
-                        </div>
-
                     </div>
                 </section>
 
-                <section class="recipes-category-block">
-                    <h2 class="category-heading">без молочних продуктів</h2>
+                <section class="recipes-category-block" data-category="bez-moloka">
+                    <h2 class="category-heading">Без молочних продуктів</h2>
                     <div class="recipes-grid">
-            
-                        <div class="food-card">
-                            <div class="card-image-box">
-                                <img src="kari.jpg" alt="Карі">
-                            </div>
-                            <div class="card-info">
-                                <div class="card-header-row">
-                                    <h4>Овочеве карі з кокосовим молоком</h4>
-                                    <span class="price-tag">190 грн</span>
-                                </div>
-                                <p class="meta-text">🕒 30 хв • Корисний</p>
-                                <p class="stats-text">👥 137 • 🔥 62 • ⭐⭐⭐⭐⭐</p>
-                            </div>
-                        </div>
-
-                        <div class="food-card">
-                            <div class="card-image-box">
-                                <img src="tai.jpg" alt="Тайська">
-                            </div>
-                            <div class="card-info">
-                                <div class="card-header-row">
-                                    <h4>Тайський Пад Тай</h4>
-                                    <span class="price-tag">250 грн</span>
-                                </div>
-                                <p class="meta-text">🕒 20 хв • Корисний</p>
-                                <p class="stats-text">👥 60 • 🔥 30 • ⭐⭐⭐⭐☆</p>
-                            </div>
-                        </div>
-
-                        <div class="food-card">
-                            <div class="card-image-box">
-                                <img src="crem.jpg" alt="Гарбузовий крем-суп">
-                            </div>
-                            <div class="card-info">
-                                <div class="card-header-row">
-                                    <h4>Гарбузовий крем-суп</h4>
-                                    <span class="price-tag">95 грн</span>
-                                </div>
-                                <p class="meta-text">🕒 35 хв • Корисний</p>
-                                <p class="stats-text">👥 137 • 🔥 62 • ⭐⭐⭐⭐⭐</p>
-                            </div>
-                        </div>
-=
                     </div>
                 </section>
 
-                <section class="recipes-category-block">
-                    <h2 class="category-heading">без яєць</h2>
+                <section class="recipes-category-block" data-category="bez-yaets">
+                    <h2 class="category-heading">Без яєць</h2>
                     <div class="recipes-grid">
-
-                        <div class="food-card">
-                            <div class="card-image-box">
-                                <img src="vivsynka.jpg" alt="Вівсяна каша з бананом та горіхами">
-                            </div>
-                            <div class="card-info">
-                                <div class="card-header-row">
-                                    <h4> Вівсяна каша з бананом та горіхами</h4>
-                                    <span class="price-tag">25 грн</span>
-                                </div>
-                                <p class="meta-text">🕒 10 хв • Швидкий, Корисний</p>
-                                <p class="stats-text">👥 144 • 🔥 76 • ⭐⭐⭐⭐⭐</p>
-                            </div>
-                        </div>
-
-                        <div class="food-card">
-                            <div class="card-image-box">
-                                <img src="sup.jpg" alt="Легкий овочевый суп">
-                            </div>
-                            <div class="card-info">
-                                <div class="card-header-row">
-                                    <h4> Легкий овочевый суп</h4>
-                                    <span class="price-tag">35 грн</span>
-                                </div>
-                                <p class="meta-text">🕒 30 хв • Гаряча</p>
-                                <p class="stats-text">👥 136 • 🔥 89 • ⭐⭐⭐⭐⭐</p>
-                            </div>
-                        </div>
-
-                        <div class="food-card">
-                            <div class="card-image-box">
-                                <img src="grechka.jpg" alt="Гречка з грибами та цибулею">
-                            </div>
-                            <div class="card-info">
-                                <div class="card-header-row">
-                                    <h4> Гречка з грибами та цибулею</h4>
-                                    <span class="price-tag">45 грн</span>
-                                </div>
-                                <p class="meta-text">🕒 25 хв • Легка</p>
-                                <p class="stats-text">👥 56 • 🔥 17 • ⭐⭐⭐⭐⭐</p>
-                            </div>
-                        </div>
-
                     </div>
                 </section>
-                
+
+                <section class="recipes-category-block" data-category="bez-cukru">
+                    <h2 class="category-heading">Без цукру</h2>
+                    <div class="recipes-grid">
+                    </div>
+                </section>
+
+                <section class="recipes-category-block" data-category="bez-glutenu">
+                    <h2 class="category-heading">Без глютену</h2>
+                    <div class="recipes-grid">
+                    </div>
+                </section>
+
+                <section class="recipes-category-block" data-category="aziyska">
+                    <h2 class="category-heading">Азійська</h2>
+                    <div class="recipes-grid">
+                    </div>
+                </section>
+
+                <section class="recipes-category-block" data-category="italiyska">
+                    <h2 class="category-heading">Італійська</h2>
+                    <div class="recipes-grid">
+                    </div>
+                </section>
+
+                <section class="recipes-category-block" data-category="kytayska">
+                    <h2 class="category-heading">Китайська</h2>
+                    <div class="recipes-grid">
+                    </div>
+                </section>
+
+                <section class="recipes-category-block" data-category="tayska">
+                    <h2 class="category-heading">Тайська</h2>
+                    <div class="recipes-grid">
+                    </div>
+                </section>
+
             <!-- ОГЛЯД -->
             <div class="tab-content" id="tab-oglyad">
                 <section class="recipes-category-block">

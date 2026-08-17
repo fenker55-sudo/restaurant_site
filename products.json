@@ -130,7 +130,7 @@
     "title": "",
     "name": "Овочеве карі з кокосовим молоком",
     "price": 190,
-    "category": "bez laktozy",
+    "category": "bez moloka",
     "image": "kari.jpg",
     "description": "🕒 30 хв • Корисний",
     "stats": {
@@ -144,7 +144,7 @@
     "title": "",
     "name": "Тайський Пад Тай",
     "price": 250,
-    "category": "bez laktozy",
+    "category": "bez moloka",
     "image": "tai.jpg",
     "description": "🕒 20 хв • Корисний",
     "stats": {
@@ -158,7 +158,7 @@
     "title": "",
     "name": "Гарбузовий крем-суп",
     "price": 95,
-    "category": "bez laktozy",
+    "category": "bez moloka",
     "image": "crem.jpg",
     "description": "🕒 35 хв • Корисний",
     "stats": {
@@ -173,7 +173,7 @@
     "name": "Вівсяна каша з бананом та горіхами",
     "price": 25,
     "category": "bez yaets",
-    "image": "vivsyanka.jpg",
+    "image": "vivsynka.jpg",
     "description": "🕒 10 хв • Швидкий, Корисний",
     "stats": {
       "👥": 144,
@@ -187,7 +187,7 @@
     "name": "Легкий овочевий суп",
     "price": 35,
     "category": "bez yaets",
-    "image": "crem.jpg",
+    "image": "sup.jpg",
     "description": "🕒 30 хв • Гаряча",
     "stats": {
       "👥": 136,
@@ -201,12 +201,279 @@
     "name": "Гречка з грибами та цибулею",
     "price": 45,
     "category": "bez yaets",
-    "image": "crem.jpg",
+    "image": "grechka.jpg",
     "description": "🕒 25 хв • Легка",
     "stats": {
       "👥": 56,
       "🔥": 17,
       "⭐": "⭐⭐⭐⭐⭐"
     }
+  },
+  {
+    "id": 16,
+    "title": "",
+    "name": "Чіа пудинг з кокосовим молоком",
+    "price": 55,
+    "category": "bez cukru",
+    "image": "chia.jpg",
+    "description": "🕒 120 хв • Легка",
+    "stats": {
+      "👥": 80,
+      "🔥": 33,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 17,
+    "title": "",
+    "name": "Запечені яблука з корицею",
+    "price": 25,
+    "category": "bez cukru",
+    "image": "apples.jpg",
+    "description": "🕒 25 хв • Легка",
+    "stats": {
+      "👥": 333,
+      "🔥": 333,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 18,
+    "title": "",
+    "name": "Сирники з бананом без борошна",
+    "price": 50,
+    "category": "bez cukru",
+    "image": "syrniki.jpg",
+    "description": "🕒 15 хв • Легка",
+    "stats": {
+      "👥": 100,
+      "🔥": 50,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 19,
+    "title": "",
+    "name": "Лосось на грилі з пюре з авокадо",
+    "price": 350,
+    "category": "bez glutenu",
+    "image": "losos.jpg",
+    "description": "🕒 20 хв • Легка",
+    "stats": {
+      "👥": 155,
+      "🔥": 55,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 20,
+    "title": "",
+    "name": "Мигдальні панкейки з ягодами",
+    "price": 150,
+    "category": "bez glutenu",
+    "image": "pancake.jpg",
+    "description": "🕒 20 хв • Сніданок",
+    "stats": {
+      "👥": 100,
+      "🔥": 50,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 21,
+    "title": "",
+    "name": "Стейк Рібай із печерицями та спаржею",
+    "price": 400,
+    "category": "bez glutenu",
+    "image": "stake.jpg",
+    "description": "🕒 25 хв • Ситна",
+    "stats": {
+      "👥": 133,
+      "🔥": 60,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 22,
+    "title": "",
+    "name": "Тайський тофу стір-фрай",
+    "price": 550,
+    "category": "aziyska",
+    "image": "thai.jpg",
+    "description": "🕒 30 хв • Дуже суха",
+    "stats": {
+      "👥": 35,
+      "🔥": 55,
+      "⭐": "⭐⭐⭐⭐☆"
+    }
+  },
+  {
+    "id": 23,
+    "title": "",
+    "name": "Креветки Кунг Пао",
+    "price": 450,
+    "category": "aziyska",
+    "image": "chinese.jpg",
+    "description": "🕒 30 хв • Дуже суха",
+    "stats": {
+      "👥": 35,
+      "🔥": 25,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 24,
+    "title": "",
+    "name": "Тайський Пад Тай",
+    "price": 250,
+    "category": "aziyska",
+    "image": "tai.jpg",
+    "description": "🕒 20 хв • Корисний",
+    "stats": {
+      "👥": 60,
+      "🔥": 30,
+      "⭐": "⭐⭐⭐⭐☆"
+    }
+  },
+  {
+    "id": 25,
+    "title": "",
+    "name": "Салат Чука з лососем та авокадо",
+    "price": 250,
+    "category": "aziyska",
+    "image": "chuka.jpg",
+    "description": "🕒 10 хв • Холодний",
+    "stats": {
+      "👥": 90,
+      "🔥": 30,
+      "⭐": "⭐⭐⭐⭐☆"
+    }
+  },
+  {
+    "id": 26,
+    "title": "",
+    "name": "Курка «Піката» в лимонному соусі",
+    "price": 130,
+    "category": "italiyska",
+    "image": "tunets.jpg",
+    "description": "🕒 15 хв • Соковитий",
+    "stats": {
+      "👥": 920,
+      "🔥": 302,
+      "⭐": "⭐⭐⭐⭐☆"
+    }
+  },
+  {
+    "id": 27,
+    "title": "",
+    "name": "Курка «Піката» в лимонному соусі",
+    "price": 130,
+    "category": "italiyska",
+    "image": "kurka.jpg",
+    "description": "🕒 20 хв • Ніжне",
+    "stats": {
+      "👥": 320,
+      "🔥": 110,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 28,
+    "title": "",
+    "name": "Баклажани «Парміньяна»",
+    "price": 120,
+    "category": "italiyska",
+    "image": "baklazhan.jpg",
+    "description": "🕒 40 хв • Густе",
+    "stats": {
+      "👥": 220,
+      "🔥": 130,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 29,
+    "title": "",
+    "name": "Яловичина по-сичуанськи",
+    "price": 250,
+    "category": "kytayska",
+    "image": "yalko.jpg",
+    "description": "🕒 20 хв • Гостре",
+    "stats": {
+      "👥": 110,
+      "🔥": 60,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 30,
+    "title": "",
+    "name": "Креветки з броколі стір-фрай",
+    "price": 310,
+    "category": "kytayska",
+    "image": "brocoli.jpg",
+    "description": "🕒 15 хв • Смажені",
+    "stats": {
+      "👥": 220,
+      "🔥": 130,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 31,
+    "title": "",
+    "name": "Свинина з імбиром та зеленою цибулею",
+    "price": 140,
+    "category": "kytayska",
+    "image": "svinina.jpg",
+    "description": "🕒 40 хв • Ситне",
+    "stats": {
+      "👥": 250,
+      "🔥": 150,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 32,
+    "title": "",
+    "name": "Тайський тофу стір-фрай",
+    "price": 550,
+    "category": "tayska",
+    "image": "thai.jpg",
+    "description": "🕒 30 хв • Дуже суха",
+    "stats": {
+      "👥": 35,
+      "🔥": 55,
+      "⭐": "⭐⭐⭐⭐☆"
+    }
+  },
+  {
+    "id": 33,
+    "title": "",
+    "name": "Тайський Пад Тай",
+    "price": 250,
+    "category": "tayska",
+    "image": "tai.jpg",
+    "description": "🕒 20 хв • Корисний",
+    "stats": {
+      "👥": 60,
+      "🔥": 30,
+      "⭐": "⭐⭐⭐⭐☆"
+    }
+  },
+  {
+    "id": 34,
+    "title": "",
+    "name": "Креветки в тамариндовому соусі",
+    "price": 330,
+    "category": "tayska",
+    "image": "krevetki.jpg",
+    "description": "🕒 40 хв • Ситне",
+    "stats": {
+      "👥": 250,
+      "🔥": 150,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
   }
+
 ]

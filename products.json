@@ -2,16 +2,127 @@
   {
     "id": 1,
     "title": "Thai",
-    "name": "Бездротові Навушники Premium",
-    "price": 2499,
-    "category": "audio",
-    "image": "images/headphones.jpg",
-    "description": "Чудове шумозаглушення, глибокий бас та до 30 годин автономної роботи.",
+    "name": "Тайський тофу стір-фрай",
+    "price": 550,
+    "category": "kuhni",
+    "image": "thai.jpg",
+    "description": "🕒 30 хв • Дуже суха",
     "stats": {
       "👥": 35,
       "🔥": 55,
       "⭐": "⭐⭐⭐⭐☆"
     }
+  },
+  {
+    "id": 2,
+    "title": "Chinese",
+    "name": "Креветки Кунг Пао",
+    "price": 450,
+    "category": "kuhni",
+    "image": "chinese.jpg",
+    "description": "🕒 30 хв • Дуже суха",
+    "stats": {
+      "👥": 35,
+      "🔥": 55,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Mexican",
+    "name": "Мексиканська курка",
+    "price": 750,
+    "category": "kuhni",
+    "image": "mexican.jpg",
+    "description": "🕒 40 хв • Дуже суха",
+    "stats": {
+      "👥": 80,
+      "🔥": 100,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 4,
+    "title": "",
+    "name": "Яєчні білкові укуси",
+    "price": 150,
+    "category": "dieta",
+    "image": "eggs.jpg",
+    "description": "🕒 10 хв • Дуже легка",
+    "stats": {
+      "👥": 80,
+      "🔥": 100,
+      "⭐": "⭐⭐⭐⭐☆"
+    }
+  },
+  {
+    "id": 5,
+    "title": "",
+    "name": "Грецький salat Фаро",
+    "price": 200,
+    "category": "dieta",
+    "image": "greek salad.jpg",
+    "description": "🕒 15 хв • Дуже суха",
+    "stats": {
+      "👥": 80,
+      "🔥": 100,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 6,
+    "title": "",
+    "name": "Середземноморська закуска",
+    "price": 100,
+    "category": "dieta",
+    "image": "diet.jpg",
+    "description": "🕒 30 хв • Дуже суха",
+    "stats": {
+      "👥": 80,
+      "🔥": 100,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 7,
+    "title": "",
+    "name": "Вівсяне печиво з шоколадом",
+    "price": 95,
+    "category": "vypichka",
+    "image": "cookies.jpg",
+    "description": "🕒 20 хв • Класика",
+    "stats": {
+      "👥": 120,
+      "🔥": 80,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 8,
+    "title": "",
+    "name": "Шоколадний кекс",
+    "price": 110,
+    "category": "vypichka",
+    "image": "cake.jpg",
+    "description": "🕒 45 хв • Шоколадний",
+    "stats": {
+      "👥": 45,
+      "🔥": 150,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
+  },
+  {
+    "id": 9,
+    "title": "",
+    "name": "Цільнозерновий хліб",
+    "price": 60,
+    "category": "vypichka",
+    "image": "bread.jpg",
+    "description": "🕒 60 хв • Корисний",
+    "stats": {
+      "👥": 200,
+      "🔥": 40,
+      "⭐": "⭐⭐⭐⭐⭐"
+    }
   }
-
 ]
